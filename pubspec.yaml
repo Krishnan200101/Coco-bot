@@ -1,0 +1,54 @@
+name: coconut_disease_app
+description: "CocoDetect — Coconut Disease Detection & Treatment App"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Localization support
+  flutter_localizations:
+    sdk: flutter
+
+  # TFLite on-device inference
+  tflite_flutter: ^0.12.1
+
+  # Image handling
+  image_picker: ^1.1.2
+  image: ^4.2.0
+
+  # Networking
+  http: ^1.2.1
+
+  # Voice input
+  speech_to_text: ^7.0.0
+
+  # Local storage
+  shared_preferences: ^2.3.2
+
+  # Animations
+  flutter_animate: ^4.5.0
+
+  # Google Fonts
+  google_fonts: ^6.2.1
+
+  # Utils
+  path_provider: ^2.1.4
+  permission_handler: ^11.3.1
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/models/coconut_model.tflite
+    - assets/models/labels.txt
